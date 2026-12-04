@@ -7,12 +7,16 @@
 
     <!-- SEO and Social Sharing -->
     <meta name="description" content="{{ page.description }}" />
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
     <meta property="og:title" content="{{ page.title }}" />
     <meta property="og:description" content="{{ page.description }}" />
     <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
     <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#fbfbfb" />
 
-    <!-- CSS -->
+    <!-- Fonts and CSS -->
+    <link rel="preload" href="/assets/fonts/Inter-4.1/web/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/css/styles.css" />
   </head>
   <body>

@@ -3,6 +3,7 @@
   src: url("/assets/fonts/Inter-4.1/web/Inter-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -10,6 +11,7 @@
   src: url("/assets/fonts/Inter-4.1/web/Inter-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
+  font-display: swap;
 }
 
 * {
@@ -83,6 +85,12 @@ ul li a:hover img {
   transform: translateY(-2px);
 }
 
+ul li a:focus-visible {
+  outline: 3px solid #38608d;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
 @media (prefers-color-scheme: dark) {
   body {
     background-color: #111;
@@ -91,5 +99,13 @@ ul li a:hover img {
 
   h2 {
     color: #aaa;
+  }
+
+  ul li a:focus-visible {
+    outline-color: #8ab4f8;
+  }
+
+  ul li a img {
+    filter: brightness(1.35);
   }
 }

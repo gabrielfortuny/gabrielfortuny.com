@@ -17,9 +17,12 @@ permalink: /
       id="{{ item.name }}"
       href="{{ item.url }}"
       title="{{ item.name }}"
+      {% if item.name != "Email" and item.name != "Resume" %}
       target="_blank"
+      rel="noopener noreferrer"
+      {% endif %}
     >
-      <img src="{{ item.icon }}" alt="{{ item.name }} button" />
+      <img src="{{ item.icon }}" alt="{{ item.name }}" />
     </a>
   </li>
   {% endfor %}
